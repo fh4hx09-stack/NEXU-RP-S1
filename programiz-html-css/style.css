@@ -1,0 +1,15 @@
+body {
+  margin: 20px;
+}
+          body { background: #050505; color: white; font-family: 'Segoe UI', sans-serif; margin: 0; }
+nav { display: flex; justify-content: space-between; padding: 20px 50px; background: rgba(0,0,0,0.8); border-bottom: 2px solid #8b0000; }
+.logo { font-size: 24px; font-weight: bold; color: #fff; }
+.red { color: #ff0000; }
+header { text-align: center; padding: 100px 20px; background: radial-gradient(#220000, #000); }
+button { background: #ff0000; border: none; padding: 15px 30px; color: white; cursor: pointer; transition: 0.4s; border-radius: 5px; }
+button:hover { background: #550000; transform: scale(1.1); }
+.dashboard { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 50px; }
+.card { background: #111; padding: 30px; text-align: center; border-radius: 10px; border: 1px solid #333; transition: 0.3s; }
+.card:hover { border-color: #ff0000; transform: translateY(-10px); }
+.icon { font-size: 40px; }
+footer { text-align: center; padding: 20px; color: #444; }
